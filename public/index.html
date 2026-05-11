@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PageSpeed Analyzer</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel">
+      <div>
+        <p class="eyebrow">Playwright PageSpeed</p>
+        <h1>Analyze a URL</h1>
+      </div>
+
+      <form id="analyzeForm" class="form">
+        <label for="urlInput">Website URL</label>
+        <div class="inputRow">
+          <input id="urlInput" name="url" type="url" placeholder="https://example.com" required>
+          <button id="submitButton" type="submit">Analyze</button>
+        </div>
+      </form>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <section id="result" class="result" hidden>
+        <div class="resultHeader">
+          <div>
+            <p class="eyebrow">Latest Result</p>
+            <h2 id="testedUrl"></h2>
+          </div>
+          <a id="pdfLink" class="pdfLink" href="#" target="_blank" rel="noreferrer">Open PDF</a>
+        </div>
+
+        <div class="scoreGrid">
+          <article class="scoreCard">
+            <span>Mobile</span>
+            <strong id="mobileScore"></strong>
+          </article>
+          <article class="scoreCard">
+            <span>Desktop</span>
+            <strong id="desktopScore"></strong>
+          </article>
+        </div>
+
+        <p id="timestamp" class="timestamp"></p>
+      </section>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
